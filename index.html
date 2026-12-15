@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lightweight Web Workflow Notes</title>
+<meta name="description" content="Notes on optimising images, managing colours and handy free tools for small static sites.">
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.7;color:#1f2937}
+h1{line-height:1.25} a{color:#2563eb} pre{background:#f3f4f6;padding:12px;overflow:auto;border-radius:6px} code{font-size:.9em}
+footer{margin-top:48px;font-size:.9em;color:#6b7280}
+</style>
+</head>
+<body>
+<main>
+<h1>Lightweight Web Workflow Notes</h1>
+<p>Notes I keep for building small static sites quickly: optimise images, lock the palette, and keep a few handy references nearby.</p>
+<h2>1. Convert images before committing</h2>
+<p>PNG screenshots bloat a repo and slow down pages. I convert them to WebP first using a client-side <a href="https://toolsprobe.com/png-to-webp">PNG to WebP converter</a> (nothing gets uploaded), then reference them with a <code>&lt;picture&gt;</code> element and a PNG fallback. Typical saving: 30 to 60 percent per image.</p>
+<h2>2. Define colours once</h2>
+<p>I grab exact values with a <a href="https://toolsprobe.com/color-picker">HEX/RGB/HSL color picker</a> and store them as CSS variables in a single <code>:root</code> block. Changing the theme then takes one edit.</p>
+<h2>3. Content helpers I keep bookmarked</h2>
+<p>Static sites still need content, and these come up more often than you'd think:</p>
+<ul>
+<li><a href="https://toolsprobe.com/blogs/universal-truths-examples">Universal truth example sentences</a>: neutral, factual sentences that make good placeholder or test copy.</li>
+<li><a href="https://toolsprobe.com/blogs/what-day-was-i-born">What day was I born?</a>: explains day-of-week calculation for any date, useful when testing date logic.</li>
+<li><a href="https://toolsprobe.com/blogs/what-to-write-on-a-certificate-of-appreciation">What to write on a certificate of appreciation</a>: template wording for contributor or hackathon certificates.</li>
+<li><a href="https://toolsprobe.com/greeting-card-maker">Greeting card maker</a>: a free browser tool for team birthday cards.</li>
+</ul>
+<p>All of these are from <a href="https://toolsprobe.com/">ToolsProbe</a>, a set of free browser-based utilities.</p>
+</main>
+<footer>Last updated December 2026.</footer>
+</body>
+</html>
