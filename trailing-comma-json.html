@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The trailing comma that breaks a JSON file</title>
+<meta name="description" content="A config file worked yesterday. Today the build fails with &quot;Unexpected token }&quot;. Very often the cause is a comma after the last item in a list or obje">
+<style>body{font-family:system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 16px;line-height:1.65;color:#1f2933}a{color:#1d4ed8}</style>
+</head>
+<body>
+<h1>The trailing comma that breaks a JSON file</h1>
+<p>A config file worked yesterday. Today the build fails with "Unexpected token }". Very often the cause is a comma after the last item in a list or object. JavaScript allows it, so editors and people add it without thinking. Strict JSON does not.</p>
+<p>The message is confusing because it points at the closing bracket, not at the comma. Look one character back from the position in the error.</p>
+<p>Two relatives of this bug are single quotes around strings and comments copied from code. Neither is valid JSON.</p>
+<p>If the file is long, paste it into a <a href="https://toolsprobe.com/json-formatter">JSON formatter that shows the line and column</a> and jump straight to the spot.</p>
+<p><small>Written by the maker of the linked tool. <a href="new-tools-2026.html">More short notes</a></small></p>
+</body>
+</html>
